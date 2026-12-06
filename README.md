@@ -1,4 +1,26 @@
-# Countersign
+# Startup Investment Intelligence
+
+Countersign helps investment teams check a startup's ownership claims against public records. In this demo, a synthetic independence claim about Helio conflicts with filed Companies House accounts and produces NEEDS REVIEW. A reference run records the ownership found in the filings.
+
+[Working demo](https://countersign.ink/startup.html#solana) · [Walkthrough video](https://countersign.ink/media/startup-solana-devnet.mp4) · [Reproduction guide and sources](examples/startup-investment.md)
+
+- [Reference memo](examples/startup-2026-11-25-8bd460e0.json) and [ownership mismatch memo](examples/startup-2026-11-25-f35ff0fd.json). Each run bought four checks for 0.04 test USDC on Ethereum Sepolia.
+- The [Solana Devnet run](examples/startup-2026-11-25-f6c66547.json) bought three checks via x402 for 0.03 test USDC and anchored the signed report digest on-chain. The reproduction guide links to the payment transactions and anchor.
+
+## Run this use case locally
+
+Use Node.js 24. From the repository root, run:
+
+```bash
+npm ci
+npm run serve
+```
+
+Open the [local Startup workspace](http://127.0.0.1:4402/app.html?case=startup). The reproduction guide covers both Helio cases, the paid Devnet checks and verification of the report anchor.
+
+## Shared Countersign code and setup
+
+This use case shares the engine, tests and evidence format with [Countersign](https://github.com/ANThonyRix/Countersign/tree/d0c9c2b13a1898d1a7c353496b8ae0c4f792e5dd). This repository includes the source, fixtures, demo media and verification tools. The common setup guide follows.
 
 Counterparty due diligence bought per answer from Telegraph miners and signed.
 
